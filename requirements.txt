@@ -1,0 +1,8 @@
+tensorflow
+numpy
+matplotlib
+pillow
+fastapi
+uvicorn
+python-multipart
+mlflow
